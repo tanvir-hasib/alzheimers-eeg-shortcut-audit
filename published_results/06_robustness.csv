@@ -1,0 +1,39 @@
+check,model,direction,AUC,low,high
+Main analysis,Band power,ds004504 -> BrainLat,0.805,0.69,0.90
+Main analysis,Shallow network,ds004504 -> BrainLat,0.776,0.66,0.87
+Main analysis,Band power,BrainLat -> ds004504,0.881,0.80,0.95
+Main analysis,Shallow network,BrainLat -> ds004504,0.828,0.72,0.92
+Size removed per channel,Band power,ds004504 -> BrainLat,0.776,0.66,0.88
+Size removed per channel,Shallow network,ds004504 -> BrainLat,0.826,0.73,0.91
+Size removed per channel,Band power,BrainLat -> ds004504,0.855,0.76,0.94
+Size removed per channel,Shallow network,BrainLat -> ds004504,0.879,0.79,0.95
+Size removed per window,Band power,ds004504 -> BrainLat,0.807,0.69,0.90
+Size removed per window,Shallow network,ds004504 -> BrainLat,0.771,0.66,0.87
+Size removed per window,Band power,BrainLat -> ds004504,0.880,0.80,0.95
+Size removed per window,Shallow network,BrainLat -> ds004504,0.827,0.71,0.92
+Relative band power,Band power,ds004504 -> BrainLat,0.778,0.66,0.89
+Relative band power,Band power,BrainLat -> ds004504,0.859,0.77,0.94
+4-30 Hz (no delta),Band power,ds004504 -> BrainLat,0.834,0.72,0.93
+4-30 Hz (no delta),Shallow network,ds004504 -> BrainLat,0.793,0.68,0.88
+4-30 Hz (no delta),Band power,BrainLat -> ds004504,0.899,0.83,0.96
+4-30 Hz (no delta),Shallow network,BrainLat -> ds004504,0.857,0.75,0.94
+2-25 Hz,Band power,ds004504 -> BrainLat,0.800,0.68,0.90
+2-25 Hz,Shallow network,ds004504 -> BrainLat,0.778,0.66,0.88
+2-25 Hz,Band power,BrainLat -> ds004504,0.898,0.82,0.97
+2-25 Hz,Shallow network,BrainLat -> ds004504,0.853,0.75,0.94
+Half as many windows,Band power,ds004504 -> BrainLat,0.812,0.69,0.91
+Half as many windows,Shallow network,ds004504 -> BrainLat,0.752,0.64,0.85
+Half as many windows,Band power,BrainLat -> ds004504,0.865,0.77,0.94
+Half as many windows,Shallow network,BrainLat -> ds004504,0.853,0.75,0.94
+First 2 minutes only,Band power,ds004504 -> BrainLat,0.769,0.65,0.88
+First 2 minutes only,Shallow network,ds004504 -> BrainLat,0.742,0.62,0.85
+First 2 minutes only,Band power,BrainLat -> ds004504,0.865,0.77,0.94
+First 2 minutes only,Shallow network,BrainLat -> ds004504,0.753,0.64,0.85
+Cz reference,Band power,ds004504 -> BrainLat,0.806,0.69,0.91
+Cz reference,Shallow network,ds004504 -> BrainLat,0.773,0.66,0.87
+Cz reference,Band power,BrainLat -> ds004504,0.901,0.83,0.97
+Cz reference,Shallow network,BrainLat -> ds004504,0.817,0.70,0.91
+Our own cleaning of ds004504,Band power,ds004504 -> BrainLat,0.796,0.68,0.90
+Our own cleaning of ds004504,Shallow network,ds004504 -> BrainLat,0.703,0.58,0.82
+Our own cleaning of ds004504,Band power,BrainLat -> ds004504,0.850,0.75,0.94
+Our own cleaning of ds004504,Shallow network,BrainLat -> ds004504,0.813,0.70,0.91

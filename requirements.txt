@@ -1,0 +1,16 @@
+# Python 3.10. Pinned versions are those used for the published results.
+# Install PyTorch first if you need a specific CUDA build: https://pytorch.org
+torch==2.8.0
+mne==1.12.1
+synapseclient==4.14.0
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+joblib
+jupyter
+# notebook 01 only
+mne-icalabel
+python-picard
+onnxruntime

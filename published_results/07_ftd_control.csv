@@ -1,0 +1,17 @@
+comparison,model,value,low,high,tested_on
+AD vs controls,Band power,0.81,0.69,0.90,BrainLat
+FTD vs controls,Band power,0.56,0.39,0.73,BrainLat
+AD vs FTD,Band power,0.81,0.68,0.91,BrainLat
+"difference (AD minus FTD, each vs controls)",Band power,0.24,0.09,0.41,BrainLat
+AD vs controls,Shallow network,0.78,0.67,0.88,BrainLat
+FTD vs controls,Shallow network,0.55,0.37,0.71,BrainLat
+AD vs FTD,Shallow network,0.71,0.54,0.86,BrainLat
+"difference (AD minus FTD, each vs controls)",Shallow network,0.23,0.07,0.41,BrainLat
+AD vs controls,Band power,0.88,0.80,0.95,ds004504
+FTD vs controls,Band power,0.74,0.59,0.87,ds004504
+AD vs FTD,Band power,0.66,0.51,0.80,ds004504
+"difference (AD minus FTD, each vs controls)",Band power,0.14,0.00,0.29,ds004504
+AD vs controls,Shallow network,0.83,0.72,0.92,ds004504
+FTD vs controls,Shallow network,0.64,0.47,0.79,ds004504
+AD vs FTD,Shallow network,0.66,0.51,0.81,ds004504
+"difference (AD minus FTD, each vs controls)",Shallow network,0.19,0.04,0.36,ds004504

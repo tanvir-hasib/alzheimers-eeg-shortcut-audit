@@ -1,0 +1,16 @@
+input,pair,AUC,low,high
+"Noise, same size",AD vs controls,1.00,0.99,1.00
+Mean and SD only,AD vs controls,1.00,1.00,1.00
+As published,AD vs controls,1.00,1.00,1.00
+"Size removed, 1-30 Hz",AD vs controls,0.79,0.68,0.88
+"Above 30 Hz, size removed",AD vs controls,0.79,0.68,0.87
+"Noise, same size",FTD vs controls,1.00,1.00,1.00
+Mean and SD only,FTD vs controls,1.00,1.00,1.00
+As published,FTD vs controls,1.00,1.00,1.00
+"Size removed, 1-30 Hz",FTD vs controls,0.54,0.40,0.69
+"Above 30 Hz, size removed",FTD vs controls,0.53,0.38,0.68
+"Noise, same size",FTD vs AD,0.49,0.42,0.56
+Mean and SD only,FTD vs AD,0.63,0.47,0.77
+As published,FTD vs AD,0.68,0.55,0.81
+"Size removed, 1-30 Hz",FTD vs AD,0.71,0.57,0.84
+"Above 30 Hz, size removed",FTD vs AD,0.49,0.34,0.65

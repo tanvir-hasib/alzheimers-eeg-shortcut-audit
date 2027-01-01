@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Code for: Non-neural differences between patient and control recordings inflate Alzheimer's disease classification in public EEG datasets"
+authors:
+  - family-names: Hasib
+    given-names: Tanvir
+    affiliation: "Faculty of Computing and Informatics, Multimedia University"
+  - family-names: Hasan
+    given-names: Khalid
+    affiliation: "Faculty of Computing and Informatics, Multimedia University"
+  - family-names: Rifat
+    given-names: Shaharear
+    affiliation: "Faculty of Computing and Informatics, Multimedia University"
+license: MIT
+version: 1.0.0

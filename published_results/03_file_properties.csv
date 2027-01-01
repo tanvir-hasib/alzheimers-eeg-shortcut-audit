@@ -1,0 +1,26 @@
+dataset,measure,type,AUC,low,high,p
+ds004504,Signal size,single,0.506,0.502,0.665,0.935
+ds004504,Recording length,single,0.54,0.503,0.683,0.588
+ds004504,Low-frequency edge,single,0.769,0.65,0.88,0.0
+ds004504,"Filter shape, 25-38 Hz",single,0.713,0.582,0.835,0.003
+ds004504,"Filter shape, 33-45 Hz",single,0.65,0.522,0.783,0.038
+ds004504,Age,single,0.564,0.503,0.703,0.371
+ds004504,ALL FILE PROPERTIES,cross-validated,0.791,0.671,0.884,
+ds004504,"DEMOGRAPHICS: age, sex",cross-validated,0.623,0.497,0.749,
+BrainLat,Signal size,single,1.0,1.0,1.0,0.0
+BrainLat,Recording length,single,0.571,0.504,0.707,0.324
+BrainLat,Low-frequency edge,single,0.561,0.504,0.709,0.417
+BrainLat,"Filter shape, 25-38 Hz",single,0.729,0.597,0.844,0.001
+BrainLat,"Filter shape, 33-45 Hz",single,0.992,0.971,1.0,0.0
+BrainLat,Age,single,0.716,0.593,0.833,0.005
+BrainLat,Years of education,single,0.851,0.751,0.933,0.0
+BrainLat,ALL FILE PROPERTIES,cross-validated,1.0,1.0,1.0,
+BrainLat,"DEMOGRAPHICS: age, sex, edu",cross-validated,0.856,0.767,0.934,
+Figshare,Signal size,single,0.981,0.952,1.0,0.0
+Figshare,Recording length,single,0.981,0.955,0.998,0.0
+Figshare,Number of channels,single,0.99,0.975,1.0,0.0
+Figshare,Original sampling rate,single,0.796,0.731,0.861,0.0
+Figshare,Low-frequency edge,single,0.983,0.956,1.0,0.0
+Figshare,"Filter shape, 25-38 Hz",single,0.533,0.503,0.628,0.501
+Figshare,"Filter shape, 33-45 Hz",single,0.542,0.502,0.631,0.42
+Figshare,ALL FILE PROPERTIES,cross-validated,0.985,0.961,1.0,

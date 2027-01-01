@@ -1,0 +1,31 @@
+dataset,version,model,AUC,low,high
+ds004504,1. As published,Band power,0.861,0.77,0.94
+ds004504,1. As published,Deep network,0.912,0.84,0.97
+ds004504,"2. Noise, same size",Band power,0.359,0.27,0.46
+ds004504,"2. Noise, same size",Deep network,0.362,0.27,0.46
+ds004504,3. Size removed,Band power,0.859,0.77,0.94
+ds004504,3. Size removed,Deep network,0.902,0.83,0.96
+ds004504,"4. Size removed, 1-30 Hz",Band power,0.865,0.77,0.94
+ds004504,"4. Size removed, 1-30 Hz",Deep network,0.923,0.86,0.97
+ds004504,"5. Size removed, above 30 Hz only",Band power,0.581,0.44,0.70
+ds004504,"5. Size removed, above 30 Hz only",Deep network,0.602,0.48,0.72
+BrainLat,1. As published,Band power,1.000,1.00,1.00
+BrainLat,1. As published,Deep network,1.000,1.00,1.00
+BrainLat,"2. Noise, same size",Band power,0.999,0.99,1.00
+BrainLat,"2. Noise, same size",Deep network,0.999,1.00,1.00
+BrainLat,3. Size removed,Band power,0.798,0.69,0.90
+BrainLat,3. Size removed,Deep network,0.712,0.59,0.82
+BrainLat,"4. Size removed, 1-30 Hz",Band power,0.796,0.68,0.90
+BrainLat,"4. Size removed, 1-30 Hz",Deep network,0.714,0.59,0.82
+BrainLat,"5. Size removed, above 30 Hz only",Band power,0.722,0.61,0.82
+BrainLat,"5. Size removed, above 30 Hz only",Deep network,0.906,0.83,0.96
+Figshare,1. As published,Band power,0.985,0.96,1.00
+Figshare,1. As published,Deep network,0.983,0.96,1.00
+Figshare,"2. Noise, same size",Band power,0.981,0.95,1.00
+Figshare,"2. Noise, same size",Deep network,0.983,0.96,1.00
+Figshare,3. Size removed,Band power,0.998,0.99,1.00
+Figshare,3. Size removed,Deep network,0.999,1.00,1.00
+Figshare,"4. Size removed, 1-30 Hz",Band power,0.996,0.99,1.00
+Figshare,"4. Size removed, 1-30 Hz",Deep network,0.998,0.99,1.00
+Figshare,"5. Size removed, above 30 Hz only",Band power,0.889,0.83,0.94
+Figshare,"5. Size removed, above 30 Hz only",Deep network,0.973,0.95,0.99

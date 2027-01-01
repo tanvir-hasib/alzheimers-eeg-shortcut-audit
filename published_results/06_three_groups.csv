@@ -1,0 +1,6 @@
+input,"balanced accuracy, 3 groups (chance 0.33)",controls called controls,patients called patients
+"Noise, same size",0.646,0.969,0.994
+Mean and SD only,0.758,1.0,1.0
+As published,0.732,1.0,1.0
+"Size removed, 1-30 Hz",0.489,0.55,0.698
+"Above 30 Hz, size removed",0.451,0.6,0.796

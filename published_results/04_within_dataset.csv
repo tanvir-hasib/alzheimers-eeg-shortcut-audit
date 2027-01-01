@@ -1,0 +1,11 @@
+dataset,model,AUC,low,high,shuffled 2.5%,shuffled 97.5%,p
+ds004504,"File facts: size, length",0.408,0.311,0.517,0.341,0.646,0.771
+ds004504,"Noise, same size",0.357,0.265,0.451,0.355,0.661,0.965
+ds004504,"Band power, 1-30 Hz",0.86,0.769,0.941,0.317,0.657,0.005
+ds004504,"Deep network, 1-30 Hz",0.923,0.864,0.972,,,
+ds004504,"Demographics: age, sex",0.598,0.471,0.726,,,
+BrainLat,"File facts: size, length",0.999,0.996,1.0,0.373,0.646,0.005
+BrainLat,"Noise, same size",0.999,0.996,1.0,0.371,0.646,0.005
+BrainLat,"Band power, 1-30 Hz",0.778,0.665,0.881,0.304,0.641,0.005
+BrainLat,"Deep network, 1-30 Hz",0.714,0.59,0.819,,,
+BrainLat,"Demographics: age, sex, edu",0.847,0.751,0.928,,,

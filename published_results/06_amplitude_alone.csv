@@ -1,0 +1,4 @@
+pair,"AUC, size alone",low,high
+AD vs controls,1.0,1.0,1.0
+FTD vs controls,1.0,1.0,1.0
+FTD vs AD,0.513,0.346,0.668

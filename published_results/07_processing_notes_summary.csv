@@ -1,0 +1,4 @@
+group,kind,already_preprocessed,eeglab,files
+AD,rs-HEP,True,"2019.1, 2020.0",35
+FTD,rs-HEP,True,"2019.1, 2020.0",19
+controls,rs,False,2022.1,46

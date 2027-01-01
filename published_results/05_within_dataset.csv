@@ -1,0 +1,12 @@
+dataset,version,model,AUC,low,high
+ds004504,"4. Size removed, 1-30 Hz",Band power,0.86,0.769,0.941
+ds004504,"4. Size removed, 1-30 Hz",EEGNet,0.897,0.825,0.958
+ds004504,"4. Size removed, 1-30 Hz",Conformer,0.915,0.85,0.968
+ds004504,"4. Size removed, 1-30 Hz",CBraMod,0.799,0.7,0.896
+BrainLat,"4. Size removed, 1-30 Hz",Band power,0.778,0.665,0.881
+BrainLat,"4. Size removed, 1-30 Hz",EEGNet,0.712,0.593,0.827
+BrainLat,"4. Size removed, 1-30 Hz",Conformer,0.683,0.547,0.792
+BrainLat,"4. Size removed, 1-30 Hz",CBraMod,0.635,0.528,0.735
+BrainLat,"2. Noise, same size",EEGNet,0.999,0.995,1.0
+BrainLat,"2. Noise, same size",Conformer,0.993,0.973,1.0
+BrainLat,"2. Noise, same size",CBraMod,0.974,0.917,1.0

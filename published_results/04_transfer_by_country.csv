@@ -1,0 +1,5 @@
+model,country,AD,controls,AUC,low,high
+Band power,AR,16,19,0.75,0.579,0.901
+Band power,CL,19,13,0.87,0.741,0.968
+Deep network,AR,16,19,0.772,0.598,0.92
+Deep network,CL,19,13,0.777,0.602,0.922

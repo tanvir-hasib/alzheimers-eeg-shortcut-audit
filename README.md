@@ -1,1 +1,80 @@
-# alzheimers-eeg-shortcut-audit
+# Shortcut audit of public Alzheimer's EEG datasets
+
+Code and result tables for the manuscript
+
+> **Non-neural differences between patient and control recordings inflate Alzheimer's disease classification in public EEG datasets**
+> Tanvir Hasib, Khalid Hasan and Shaharear Rifat
+> Faculty of Computing and Informatics, Multimedia University, Malaysia
+> Manuscript in preparation
+
+## What this study asks
+
+Models often separate people with Alzheimer's disease (AD) from healthy controls almost perfectly in public EEG datasets. We tested how much of this can come from differences between patient and control *files*, and whether any signal is left that works in a second dataset.
+
+![Study design](images/design.png)
+
+## Main findings
+
+- **Random noise is enough in two of three datasets.** Noise that keeps only each person's signal amplitude separates AD from controls with an AUC of 1.00 in BrainLat and 0.98 in the Figshare dataset. In ds004504 it does not (0.36).
+- **BrainLat patient and control files have different processing histories.** Patient recordings have about 16 times the power of control recordings.
+- **A moderate signal remains.** With amplitude removed, a band-power model trained on ds004504 reaches an AUC of 0.81 in BrainLat, and 0.88 in the other direction.
+- **Larger networks were not clearly better** than band power when tested on the other dataset.
+- **AD is separated from frontotemporal dementia (FTD)** in BrainLat (AUC 0.81), although both groups have the same kind of files.
+
+![Noise test](images/noise_test.png)
+
+![Transfer between datasets](images/transfer.png)
+
+## Repository layout
+
+| Folder | Content |
+|---|---|
+| `notebooks/` | The analysis, in the order it is run |
+| `published_results/` | Summary tables reported in the manuscript |
+| `data/` | Empty; see [`data/README.md`](data/README.md) for the downloads |
+| `results/` | Empty; the notebooks write here |
+
+| Notebook | Purpose | Needs |
+|---|---|---|
+| `01_clean_ds004504` | Our own cleaning of the raw recordings (one robustness check) | ds004504 raw files |
+| `02_download_brainlat` | Downloads BrainLat EEG and checks the files | Synapse account |
+| `03_file_audit` | File properties and the noise test in three datasets | all three datasets |
+| `04_transfer` | Training on one dataset and testing on the other | 03 |
+| `05_deep_networks` | EEGNet, Conformer and pretrained CBraMod | 04 |
+| `06_ftd_and_robustness` | FTD files and nine changes to the analysis | 01 (one check) |
+| `07_ftd_control` | AD models applied to FTD patients | 02 |
+| `08_figures` | Figures that need the recordings | all three datasets |
+
+## How to run
+
+```bash
+git clone https://github.com/YOUR-USERNAME/alzheimers-eeg-shortcut-audit.git
+cd alzheimers-eeg-shortcut-audit
+python -m venv .venv
+# Windows: .venv\Scripts\activate    Linux or macOS: source .venv/bin/activate
+pip install -r requirements.txt
+jupyter lab
+```
+
+1. Download the data as described in [`data/README.md`](data/README.md).
+2. Run the notebooks in order from inside the `notebooks` folder. Paths are set in the first code cell of each notebook.
+
+Finished models are saved, so a notebook can be stopped and run again. The published results were computed with Python 3.10 and PyTorch 2.8 on an NVIDIA RTX 2080 Ti. Small differences are expected on other hardware. Notebooks 03 and 05 take the longest (about 80 and 90 minutes on that machine).
+
+## Notes on the analysis
+
+- **Size and amplitude.** The notebooks say "signal size" where the manuscript says "amplitude": the median standard deviation over 4 s segments and channels.
+- **Decision rules.** The rules for transfer, robustness and the FTD control are written at the top of each notebook. They were set before that analysis was run on the real data, but were not registered publicly.
+- **Correction.** In notebook 03, the 1-30 Hz band-power features still include a 30-45 Hz band. Notebook 04 corrects this, and the manuscript uses the corrected values for ds004504 and BrainLat.
+- **Earlier work.** We had used ds004504 and BrainLat before in exploratory analyses of other EEG measures. Those analyses are not part of this study.
+- **Cleaned notebooks.** These notebooks were renumbered and their paths and comments edited after the published runs. The FTD download was moved to notebook 02. The analysis settings were not changed.
+
+## Related observation
+
+The amplitude difference in BrainLat was also described independently in a [public code repository](https://github.com/LorDave1/openengram/pull/29) in December 2026.
+
+## Citation and licence
+
+Please cite the manuscript and the original dataset papers. Citation details are in [`CITATION.cff`](CITATION.cff). The code is released under the [MIT licence](LICENSE); see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for CBraMod. The datasets have their own terms.
+
+This code is for research only and is not a diagnostic tool.

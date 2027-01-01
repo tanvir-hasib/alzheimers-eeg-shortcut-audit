@@ -1,0 +1,7 @@
+model,comparison,"people, first group","people, second group","p, after age, sex, edu"
+Band power,AD vs FTD,35,17,0.0025
+Band power,AD vs controls,35,32,0.0015
+Band power,FTD vs controls,17,32,0.4695
+Shallow network,AD vs FTD,35,17,0.0295
+Shallow network,AD vs controls,35,32,0.022
+Shallow network,FTD vs controls,17,32,0.195

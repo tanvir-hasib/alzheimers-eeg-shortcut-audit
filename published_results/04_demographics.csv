@@ -1,0 +1,5 @@
+dataset,demographics,EEG model (trained on the other dataset),AUC demographics,AUC with EEG,gain,low,high,p
+BrainLat,"age, sex, edu",Band power,0.856,0.888,0.032,-0.038,0.097,0.002
+BrainLat,"age, sex, edu",Deep network,0.856,0.863,0.007,-0.045,0.051,0.022
+ds004504,"age, sex",Band power,0.623,0.868,0.245,0.117,0.378,0.0
+ds004504,"age, sex",Deep network,0.623,0.822,0.2,0.065,0.328,0.0
