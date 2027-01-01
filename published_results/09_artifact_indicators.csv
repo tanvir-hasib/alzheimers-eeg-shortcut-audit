@@ -1,0 +1,19 @@
+dataset,indicator,pair,AUC,low,high
+ds004504,slow frontal excess,AD vs controls,0.5259,0.386,0.6676
+ds004504,slow frontal excess,FTD vs controls,0.6147,0.4528,0.7631
+ds004504,slow frontal excess,AD vs FTD,0.3961,0.2379,0.5495
+ds004504,fast temporal excess,AD vs controls,0.5967,0.4473,0.7347
+ds004504,fast temporal excess,FTD vs controls,0.6297,0.4663,0.7826
+ds004504,fast temporal excess,AD vs FTD,0.4493,0.3019,0.5966
+ds004504,30-45 Hz temporal excess,AD vs controls,0.5862,0.4339,0.7213
+ds004504,30-45 Hz temporal excess,FTD vs controls,0.6807,0.5277,0.8336
+ds004504,30-45 Hz temporal excess,AD vs FTD,0.4155,0.2681,0.5616
+BrainLat,slow frontal excess,AD vs controls,0.5018,0.3607,0.642
+BrainLat,slow frontal excess,FTD vs controls,0.4861,0.3246,0.6598
+BrainLat,slow frontal excess,AD vs FTD,0.5063,0.3301,0.6825
+BrainLat,fast temporal excess,AD vs controls,0.4696,0.333,0.6063
+BrainLat,fast temporal excess,FTD vs controls,0.3906,0.2292,0.5642
+BrainLat,fast temporal excess,AD vs FTD,0.5762,0.4206,0.727
+BrainLat,30-45 Hz temporal excess,AD vs controls,0.4027,0.2732,0.5357
+BrainLat,30-45 Hz temporal excess,FTD vs controls,0.3021,0.1528,0.4722
+BrainLat,30-45 Hz temporal excess,AD vs FTD,0.5841,0.4222,0.7492

@@ -1,0 +1,5 @@
+direction,cut-off,value,sensitivity,specificity,balanced accuracy,share of FTD called AD
+ds004504 -> BrainLat,0.5,0.5,"0.74 [0.60, 0.89]","0.72 [0.56, 0.88]","0.73 [0.62, 0.83]",0.3889
+ds004504 -> BrainLat,from training data,0.3643,"0.94 [0.86, 1.00]","0.38 [0.22, 0.53]","0.66 [0.57, 0.75]",0.6667
+BrainLat -> ds004504,0.5,0.5,"0.81 [0.67, 0.92]","0.83 [0.69, 0.97]","0.82 [0.72, 0.91]",0.6087
+BrainLat -> ds004504,from training data,0.4515,"0.83 [0.69, 0.94]","0.76 [0.59, 0.90]","0.80 [0.70, 0.89]",0.6522

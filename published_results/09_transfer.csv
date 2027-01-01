@@ -1,0 +1,7 @@
+features,direction,AUC,low,high
+Band power,ds004504 -> BrainLat,0.8054,0.6893,0.9
+Band power,BrainLat -> ds004504,0.8812,0.7989,0.9521
+Band power above the slope,ds004504 -> BrainLat,0.7464,0.6231,0.8536
+Band power above the slope,BrainLat -> ds004504,0.9023,0.8209,0.9674
+"Slope only, 19 channels",ds004504 -> BrainLat,0.625,0.4902,0.7545
+"Slope only, 19 channels",BrainLat -> ds004504,0.705,0.5785,0.817

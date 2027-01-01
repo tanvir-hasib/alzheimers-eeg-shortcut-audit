@@ -1,0 +1,5 @@
+dataset,group,test,people,median score,Spearman rho,low,high,p
+BrainLat,AD,MoCA,29,17.0,0.0491,-0.3221,0.4251,0.8002
+BrainLat,FTD,MoCA,13,23.0,-0.395,-0.693,0.1357,0.1816
+ds004504,AD,MMSE,36,20.0,-0.1253,-0.4392,0.1845,0.4666
+ds004504,FTD,MMSE,23,22.0,-0.003,-0.4692,0.4287,0.9891

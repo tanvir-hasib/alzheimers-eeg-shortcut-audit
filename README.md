@@ -2,8 +2,8 @@
 
 Code and result tables for the manuscript
 
-> **Non-neural differences between patient and control recordings inflate Alzheimer's disease classification in public EEG datasets**
-> Tanvir Hasib, Khalid Hasan and Shaharear Rifat
+> **Recording differences between patients and controls inflate Alzheimer's disease classification in public EEG datasets**
+> Tanvir Hasib, Mir Khalid Hassan and Md. Shaharear Refat
 > Faculty of Computing and Informatics, Multimedia University, Malaysia
 > Manuscript in preparation
 
@@ -19,7 +19,9 @@ Models often separate people with Alzheimer's disease (AD) from healthy controls
 - **BrainLat patient and control files have different processing histories.** Patient recordings have about 16 times the power of control recordings.
 - **A moderate signal remains.** With amplitude removed, a band-power model trained on ds004504 reaches an AUC of 0.81 in BrainLat, and 0.88 in the other direction.
 - **Larger networks were not clearly better** than band power when tested on the other dataset.
+- **The noise test has limits.** It finds amplitude differences, but not differences in filtering or artifact correction.
 - **AD is separated from frontotemporal dementia (FTD)** in BrainLat (AUC 0.81), although both groups have the same kind of files.
+- **The score is not a diagnostic tool.** It was unrelated to cognitive test results, and its decision threshold did not transfer reliably.
 
 ![Noise test](images/noise_test.png)
 
@@ -44,11 +46,12 @@ Models often separate people with Alzheimer's disease (AD) from healthy controls
 | `06_ftd_and_robustness` | FTD files and nine changes to the analysis | 01 (one check) |
 | `07_ftd_control` | AD models applied to FTD patients | 02 |
 | `08_figures` | Figures that need the recordings | all three datasets |
+| `09_additional_analyses` | Known processing differences, parts of the signal, demographics, thresholds, stability | all three datasets, 04 |
 
 ## How to run
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/alzheimers-eeg-shortcut-audit.git
+git clone https://github.com/tanvir-hasib/alzheimers-eeg-shortcut-audit.git
 cd alzheimers-eeg-shortcut-audit
 python -m venv .venv
 # Windows: .venv\Scripts\activate    Linux or macOS: source .venv/bin/activate
@@ -65,7 +68,8 @@ Finished models are saved, so a notebook can be stopped and run again. The publi
 
 - **Size and amplitude.** The notebooks say "signal size" where the manuscript says "amplitude": the median standard deviation over 4 s segments and channels.
 - **Decision rules.** The rules for transfer, robustness and the FTD control are written at the top of each notebook. They were set before that analysis was run on the real data, but were not registered publicly.
-- **Correction.** In notebook 03, the 1-30 Hz band-power features still include a 30-45 Hz band. Notebook 04 corrects this, and the manuscript uses the corrected values for ds004504 and BrainLat.
+- **Correction.** In notebook 03, the 1-30 Hz band-power features still include a 30-45 Hz band. Notebook 04 corrects this for ds004504 and BrainLat, and notebook 09 for the Figshare dataset. The manuscript uses the corrected values.
+- **Additional analyses.** Notebook 09 was planned after the main results were known. Its settings were fixed before it was run, and all its results are reported.
 - **Earlier work.** We had used ds004504 and BrainLat before in exploratory analyses of other EEG measures. Those analyses are not part of this study.
 - **Cleaned notebooks.** These notebooks were renumbered and their paths and comments edited after the published runs. The FTD download was moved to notebook 02. The analysis settings were not changed.
 

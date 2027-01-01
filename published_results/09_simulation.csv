@@ -1,0 +1,25 @@
+extra processing,input,median AUC,lowest,highest
+Nothing,"Noise, same amplitude",0.499,0.3147,0.6238
+Nothing,As processed,0.5186,0.3721,0.6217
+Nothing,Amplitude removed,0.4899,0.2579,0.6057
+Nothing,"Amplitude removed, 1-30 Hz",0.5005,0.3199,0.5922
+Scaled by 4,"Noise, same amplitude",0.9804,0.9592,1.0
+Scaled by 4,As processed,0.9956,0.9814,1.0
+Scaled by 4,Amplitude removed,0.4899,0.2579,0.6057
+Scaled by 4,"Amplitude removed, 1-30 Hz",0.5005,0.3199,0.5922
+"Filtered again, 0.5-40 Hz","Noise, same amplitude",0.561,0.431,0.7214
+"Filtered again, 0.5-40 Hz",As processed,0.8452,0.7587,0.8987
+"Filtered again, 0.5-40 Hz",Amplitude removed,0.8811,0.7736,0.9494
+"Filtered again, 0.5-40 Hz","Amplitude removed, 1-30 Hz",0.501,0.3204,0.5886
+High-pass at 1 Hz,"Noise, same amplitude",0.638,0.5147,0.7747
+High-pass at 1 Hz,As processed,0.8667,0.8067,0.9034
+High-pass at 1 Hz,Amplitude removed,0.8928,0.8155,0.9442
+High-pass at 1 Hz,"Amplitude removed, 1-30 Hz",0.4969,0.3375,0.6258
+Slow frontal signal halved,"Noise, same amplitude",0.508,0.3189,0.6682
+Slow frontal signal halved,As processed,0.6191,0.4915,0.7933
+Slow frontal signal halved,Amplitude removed,0.6734,0.476,0.8093
+Slow frontal signal halved,"Amplitude removed, 1-30 Hz",0.6889,0.5566,0.8336
+"All: scale, 0.5-40 Hz, slow frontal","Noise, same amplitude",0.9783,0.9576,1.0
+"All: scale, 0.5-40 Hz, slow frontal",As processed,0.9941,0.9809,1.0
+"All: scale, 0.5-40 Hz, slow frontal",Amplitude removed,0.9132,0.846,0.97
+"All: scale, 0.5-40 Hz, slow frontal","Amplitude removed, 1-30 Hz",0.7054,0.5664,0.8351

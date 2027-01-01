@@ -1,0 +1,7 @@
+tested on,pair,pairs,"age, first","age, second","education, first","education, second",AUC,low,high
+BrainLat,AD vs controls,15,75.0,73.0,12.0,12.0,0.7911,0.6222,0.9333
+BrainLat,FTD vs controls,15,66.0,66.0,17.0,18.0,0.4756,0.2489,0.7023
+BrainLat,AD vs FTD,10,76.5,75.5,13.5,15.0,0.73,0.44,0.96
+ds004504,AD vs controls,29,68.0,67.0,,,0.8989,0.8145,0.9643
+ds004504,FTD vs controls,20,65.5,65.5,,,0.6975,0.5325,0.835
+ds004504,AD vs FTD,23,64.0,64.0,,,0.6862,0.5255,0.8242

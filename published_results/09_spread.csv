@@ -1,0 +1,7 @@
+dataset,input,what varies,mean AUC,SD,lowest,highest
+ds004504,"Noise, same amplitude",50 sets of noise,0.4232,0.0721,0.3352,0.7126
+ds004504,"Amplitude removed, 1-30 Hz",20 fold allocations,0.8578,0.0135,0.8266,0.8889
+BrainLat,"Noise, same amplitude",50 sets of noise,0.9982,0.0,0.9982,0.9982
+BrainLat,"Amplitude removed, 1-30 Hz",20 fold allocations,0.7869,0.0257,0.7455,0.8527
+Figshare,"Noise, same amplitude",50 sets of noise,0.9811,0.0,0.9811,0.9811
+Figshare,"Amplitude removed, 1-30 Hz",20 fold allocations,0.9946,0.0026,0.9873,0.9987

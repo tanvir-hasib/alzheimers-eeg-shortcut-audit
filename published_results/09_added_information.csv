@@ -1,0 +1,7 @@
+tested on,pair,people,covariates,p
+BrainLat,AD vs controls,67,"age, sex, education, country",0.004
+BrainLat,FTD vs controls,49,"age, sex, education, country",0.583
+BrainLat,AD vs FTD,52,"age, sex, education, country",0.004
+ds004504,AD vs controls,65,"age, sex",0.0005
+ds004504,FTD vs controls,52,"age, sex",0.0015
+ds004504,AD vs FTD,59,"age, sex",0.0125

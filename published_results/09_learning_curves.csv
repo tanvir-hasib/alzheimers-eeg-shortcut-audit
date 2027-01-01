@@ -1,0 +1,17 @@
+direction,model,training people,draws,mean AUC,10th percentile,90th percentile
+ds004504 -> BrainLat,Band power,20,50,0.7567,0.7238,0.7894
+ds004504 -> BrainLat,Band power,30,50,0.7874,0.7504,0.833
+ds004504 -> BrainLat,Band power,40,50,0.7893,0.763,0.8209
+ds004504 -> BrainLat,Band power,50,50,0.805,0.7854,0.8271
+ds004504 -> BrainLat,Band power,58,50,0.8112,0.7919,0.8331
+ds004504 -> BrainLat,Shallow network,20,5,0.7079,0.6605,0.767
+ds004504 -> BrainLat,Shallow network,40,5,0.7375,0.7068,0.7659
+ds004504 -> BrainLat,Shallow network,58,5,0.7593,0.7509,0.7664
+BrainLat -> ds004504,Band power,20,50,0.8519,0.8186,0.8884
+BrainLat -> ds004504,Band power,30,50,0.8593,0.8265,0.8938
+BrainLat -> ds004504,Band power,40,50,0.8723,0.8456,0.894
+BrainLat -> ds004504,Band power,50,50,0.8752,0.8539,0.8957
+BrainLat -> ds004504,Band power,64,50,0.8788,0.8688,0.8861
+BrainLat -> ds004504,Shallow network,20,5,0.841,0.8004,0.8762
+BrainLat -> ds004504,Shallow network,40,5,0.8563,0.827,0.8864
+BrainLat -> ds004504,Shallow network,64,5,0.8517,0.8429,0.8603

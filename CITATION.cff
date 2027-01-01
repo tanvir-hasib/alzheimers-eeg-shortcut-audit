@@ -1,16 +1,20 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 type: software
-title: "Code for: Non-neural differences between patient and control recordings inflate Alzheimer's disease classification in public EEG datasets"
+title: "Code for: Recording differences between patients and controls inflate Alzheimer's disease classification in public EEG datasets"
 authors:
   - family-names: Hasib
     given-names: Tanvir
+    orcid: "https://orcid.org/0009-0000-9955-6874"
     affiliation: "Faculty of Computing and Informatics, Multimedia University"
-  - family-names: Hasan
-    given-names: Khalid
+  - family-names: Hassan
+    given-names: Mir Khalid
+    orcid: "https://orcid.org/0009-0006-6373-6842"
     affiliation: "Faculty of Computing and Informatics, Multimedia University"
-  - family-names: Rifat
-    given-names: Shaharear
+  - family-names: Refat
+    given-names: Md. Shaharear
+    orcid: "https://orcid.org/0009-0005-5380-631X"
     affiliation: "Faculty of Computing and Informatics, Multimedia University"
 license: MIT
 version: 1.0.0
+repository-code: "https://github.com/tanvir-hasib/alzheimers-eeg-shortcut-audit"

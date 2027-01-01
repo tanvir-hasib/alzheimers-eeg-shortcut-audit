@@ -1,0 +1,7 @@
+extra processing of the controls,"shift, AUC",median shift (SD of controls),shift low,shift high,AD vs processed controls,low,high
+Nothing,0.5,0.0,0.0,0.0,0.8054,0.6911,0.9036
+Scaled by 4,0.5,0.0,0.0,0.0,0.8054,0.6911,0.9036
+"Filtered again, 0.5-40 Hz",0.5137,0.0007,0.0004,0.001,0.8054,0.6911,0.9036
+High-pass at 1 Hz,0.5225,0.0192,0.0173,0.0216,0.8054,0.6911,0.9036
+Slow frontal signal halved,0.5332,0.0505,0.0415,0.062,0.7973,0.6821,0.8982
+"All: scale, 0.5-40 Hz, slow frontal",0.5332,0.0521,0.0421,0.0627,0.7973,0.6821,0.8982
