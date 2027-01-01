@@ -5,7 +5,7 @@ Code and result tables for the manuscript
 > **Recording differences between patients and controls inflate Alzheimer's disease classification in public EEG datasets**
 > Tanvir Hasib, Mir Khalid Hassan and Md. Shaharear Refat
 > Faculty of Computing and Informatics, Multimedia University, Malaysia
-> Manuscript in preparation
+> Submitted to *Journal of Neural Engineering*
 
 ## What this study asks
 
