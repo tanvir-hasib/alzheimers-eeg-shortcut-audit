@@ -16,6 +16,9 @@ Summary tables from the runs reported in the manuscript, rounded as the notebook
 | `06_robustness.csv`, `06_intervals_with_training_resampled.csv` | Robustness of transfer |
 | `07_processing_notes_summary.csv` | Processing notes in the BrainLat headers |
 | `07_ftd_control.csv`, `07_adjusted.csv` | AD models applied to FTD patients |
-| `09_*.csv` | Additional analyses, one table per section of notebook 09 |
+| `09_*.csv` | Additional analyses, tables of notebook 09 |
+| `10_band_power_change.csv`, `10_transfer.csv`, `10_within_dataset.csv`, `10_edge_error.csv` | Filtering of segments against filtering of the whole recording |
+| `10_channels.csv`, `10_regions.csv`, `10_information.csv`, `10_scrambled.csv`, `10_influence.csv`, `10_temporal_followup.csv` | Source of the 30-45 Hz result |
+| `10_amplitude_and_noise.csv` | Amplitude itself against a classifier trained on noise |
 
 In `03_five_versions.csv`, the band-power rows for version 4 (1-30 Hz) still include a 30-45 Hz band. The corrected values are in `04_within_dataset.csv` (ds004504, BrainLat) and `09_corrected_four_bands.csv` (all three) and are the ones used in the manuscript. A `p` of 0.0 means below 0.001.

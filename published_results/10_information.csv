@@ -1,0 +1,25 @@
+information,dataset,pair,AUC,low,high
+power of each channel,ds004504,AD vs controls,0.5805,0.4467,0.7028
+power of each channel,ds004504,FTD vs controls,0.7076,0.5622,0.8411
+power of each channel,ds004504,AD vs FTD,0.5588,0.4271,0.6925
+power of each channel,BrainLat,AD vs controls,0.7997,0.6917,0.8938
+power of each channel,BrainLat,FTD vs controls,0.5376,0.3721,0.6974
+power of each channel,BrainLat,AD vs FTD,0.4831,0.328,0.6408
+relations between channels,ds004504,AD vs controls,0.6268,0.493,0.7503
+relations between channels,ds004504,FTD vs controls,0.7121,0.5607,0.8511
+relations between channels,ds004504,AD vs FTD,0.6159,0.4831,0.7537
+relations between channels,BrainLat,AD vs controls,0.6012,0.4619,0.7277
+relations between channels,BrainLat,FTD vs controls,0.6007,0.4352,0.7471
+relations between channels,BrainLat,AD vs FTD,0.6608,0.4936,0.8154
+steadiness,ds004504,AD vs controls,0.6398,0.5041,0.7705
+steadiness,ds004504,FTD vs controls,0.3933,0.2814,0.5192
+steadiness,ds004504,AD vs FTD,0.7073,0.57,0.8325
+steadiness,BrainLat,AD vs controls,0.7223,0.5976,0.8307
+steadiness,BrainLat,FTD vs controls,0.6539,0.485,0.8114
+steadiness,BrainLat,AD vs FTD,0.6958,0.5339,0.8413
+all three,ds004504,AD vs controls,0.6638,0.5332,0.7778
+all three,ds004504,FTD vs controls,0.7081,0.5577,0.8481
+all three,ds004504,AD vs FTD,0.628,0.4795,0.7754
+all three,BrainLat,AD vs controls,0.786,0.6735,0.8819
+all three,BrainLat,FTD vs controls,0.5943,0.4323,0.7442
+all three,BrainLat,AD vs FTD,0.6323,0.4618,0.8

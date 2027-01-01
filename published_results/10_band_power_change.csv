@@ -1,0 +1,41 @@
+version,dataset,band,median correlation with main,lowest channel,largest shift (SD),largest change in AD - control difference (SD)
+Recording filtered,ds004504,delta,0.9995,0.9992,0.0261,0.03
+Recording filtered,ds004504,theta,0.9995,0.9993,0.0253,0.0337
+Recording filtered,ds004504,alpha,0.9997,0.9996,0.0263,0.0123
+Recording filtered,ds004504,beta,0.9996,0.9994,0.0247,0.0259
+Recording filtered,BrainLat,delta,0.9993,0.9988,0.0445,0.0273
+Recording filtered,BrainLat,theta,0.9998,0.9997,0.0634,0.0064
+Recording filtered,BrainLat,alpha,0.9997,0.9996,0.075,0.009
+Recording filtered,BrainLat,beta,0.9998,0.9997,0.06,0.0137
+"Recording filtered, FIR",ds004504,delta,0.9854,0.9748,0.2234,0.2099
+"Recording filtered, FIR",ds004504,theta,0.985,0.9783,0.3126,0.1134
+"Recording filtered, FIR",ds004504,alpha,0.9897,0.9831,0.3249,0.0628
+"Recording filtered, FIR",ds004504,beta,0.9868,0.9833,0.2231,0.0247
+"Recording filtered, FIR",BrainLat,delta,0.994,0.9869,0.3276,0.0574
+"Recording filtered, FIR",BrainLat,theta,0.9972,0.9961,0.1682,0.0422
+"Recording filtered, FIR",BrainLat,alpha,0.9979,0.9958,0.1975,0.0412
+"Recording filtered, FIR",BrainLat,beta,0.9984,0.9979,0.0614,0.0437
+"Segments filtered, longest padding",ds004504,delta,0.9998,0.9992,0.0171,0.0201
+"Segments filtered, longest padding",ds004504,theta,0.9999,0.9998,0.0261,0.0149
+"Segments filtered, longest padding",ds004504,alpha,0.9999,0.9999,0.0272,0.004
+"Segments filtered, longest padding",ds004504,beta,0.9999,0.9999,0.0255,0.0099
+"Segments filtered, longest padding",BrainLat,delta,0.9997,0.9995,0.0272,0.0175
+"Segments filtered, longest padding",BrainLat,theta,0.9999,0.9999,0.0232,0.0077
+"Segments filtered, longest padding",BrainLat,alpha,0.9999,0.9998,0.0275,0.0053
+"Segments filtered, longest padding",BrainLat,beta,0.9999,0.9999,0.022,0.0083
+"Segments filtered, ends dropped",ds004504,delta,0.9883,0.9799,0.0376,0.071
+"Segments filtered, ends dropped",ds004504,theta,0.9957,0.9812,0.0689,0.1366
+"Segments filtered, ends dropped",ds004504,alpha,0.9983,0.9878,0.0685,0.0545
+"Segments filtered, ends dropped",ds004504,beta,0.9978,0.9891,0.0451,0.0281
+"Segments filtered, ends dropped",BrainLat,delta,0.9944,0.9904,0.0583,0.1104
+"Segments filtered, ends dropped",BrainLat,theta,0.994,0.991,0.08,0.0728
+"Segments filtered, ends dropped",BrainLat,alpha,0.9957,0.9903,0.0772,0.0468
+"Segments filtered, ends dropped",BrainLat,beta,0.9981,0.9961,0.0637,0.0266
+No band-pass filter,ds004504,delta,0.9479,0.9238,0.0761,0.3239
+No band-pass filter,ds004504,theta,0.9293,0.8988,0.8075,0.2563
+No band-pass filter,ds004504,alpha,0.9451,0.9111,0.8409,0.1634
+No band-pass filter,ds004504,beta,0.9278,0.9096,0.7081,0.0894
+No band-pass filter,BrainLat,delta,0.9887,0.9816,0.235,0.0773
+No band-pass filter,BrainLat,theta,0.9901,0.9872,0.3465,0.0865
+No band-pass filter,BrainLat,alpha,0.9931,0.9861,0.4104,0.0702
+No band-pass filter,BrainLat,beta,0.9947,0.9908,0.2315,0.0919

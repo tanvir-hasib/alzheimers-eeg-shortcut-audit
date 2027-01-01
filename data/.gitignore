@@ -1,0 +1,4 @@
+# Downloaded EEG goes here and is never committed
+*
+!.gitignore
+!README.md

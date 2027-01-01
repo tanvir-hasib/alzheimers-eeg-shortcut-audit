@@ -1,0 +1,17 @@
+version,model,direction,AUC,low,high,difference,d low,d high,AD vs FTD,FTD low,FTD high
+Segments filtered (main analysis),Band power,ds004504 -> BrainLat,0.8054,0.6893,0.9,0.0,0.0,0.0,0.8079,0.681,0.9143
+Segments filtered (main analysis),Band power,BrainLat -> ds004504,0.8812,0.7989,0.9521,0.0,0.0,0.0,0.6643,0.5109,0.8007
+Recording filtered,Band power,ds004504 -> BrainLat,0.8054,0.6893,0.9,0.0,0.0,0.0,0.8032,0.6762,0.9127
+Recording filtered,Band power,BrainLat -> ds004504,0.8812,0.7979,0.9521,0.0,-0.0048,0.0048,0.6643,0.5109,0.8007
+"Recording filtered, FIR",Band power,ds004504 -> BrainLat,0.8036,0.6875,0.8982,-0.0018,-0.0098,0.0036,0.8048,0.6793,0.9127
+"Recording filtered, FIR",Band power,BrainLat -> ds004504,0.8736,0.7864,0.9464,-0.0077,-0.022,0.0048,0.6606,0.5012,0.7983
+"Segments filtered, longest padding",Band power,ds004504 -> BrainLat,0.8062,0.6902,0.9009,0.0009,0.0,0.0054,0.8048,0.6778,0.9143
+"Segments filtered, longest padding",Band power,BrainLat -> ds004504,0.8812,0.7979,0.9521,0.0,-0.0048,0.0048,0.6618,0.5048,0.7995
+"Segments filtered, ends dropped",Band power,ds004504 -> BrainLat,0.8018,0.6857,0.8965,-0.0036,-0.017,0.0071,0.7952,0.6603,0.9048
+"Segments filtered, ends dropped",Band power,BrainLat -> ds004504,0.8927,0.8142,0.9579,0.0115,0.001,0.0297,0.6715,0.5169,0.8092
+No band-pass filter,Band power,ds004504 -> BrainLat,0.808,0.6937,0.9018,0.0027,-0.008,0.0143,0.8095,0.6857,0.9143
+No band-pass filter,Band power,BrainLat -> ds004504,0.8659,0.7768,0.9387,-0.0153,-0.0632,0.0307,0.6473,0.4927,0.7839
+Segments filtered (main analysis),Shallow network,ds004504 -> BrainLat,0.7766,0.6575,0.8745,0.0,0.0,0.0,0.7079,0.5432,0.8546
+Segments filtered (main analysis),Shallow network,BrainLat -> ds004504,0.8285,0.7197,0.9213,0.0,0.0,0.0,0.6621,0.5065,0.8048
+Recording filtered,Shallow network,ds004504 -> BrainLat,0.7716,0.6511,0.8705,-0.005,-0.0127,0.0016,0.7079,0.5413,0.855
+Recording filtered,Shallow network,BrainLat -> ds004504,0.8245,0.7161,0.9178,-0.004,-0.0117,0.0033,0.6628,0.5058,0.8063

@@ -1,0 +1,14 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.pth
+*.npy
+*.fif
+*.set
+*.fdt
+*.mat
+.synapseCache/
+.synapseConfig
+.env
+.DS_Store
+Thumbs.db

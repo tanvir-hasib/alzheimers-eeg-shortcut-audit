@@ -1,0 +1,13 @@
+version,dataset,AUC within the dataset,low,high
+Segments filtered (main analysis),ds004504,0.8598,0.7647,0.9416
+Segments filtered (main analysis),BrainLat,0.7783,0.6622,0.8771
+Recording filtered,ds004504,0.8592,0.7647,0.9416
+Recording filtered,BrainLat,0.7786,0.6637,0.8765
+"Recording filtered, FIR",ds004504,0.8589,0.7631,0.9416
+"Recording filtered, FIR",BrainLat,0.7839,0.6673,0.8839
+"Segments filtered, longest padding",ds004504,0.8602,0.7653,0.9419
+"Segments filtered, longest padding",BrainLat,0.7768,0.6607,0.8756
+"Segments filtered, ends dropped",ds004504,0.857,0.764,0.9393
+"Segments filtered, ends dropped",BrainLat,0.7833,0.6649,0.8833
+No band-pass filter,ds004504,0.8503,0.7522,0.9355
+No band-pass filter,BrainLat,0.7857,0.6699,0.8839

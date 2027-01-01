@@ -1,0 +1,9 @@
+dataset,calculation,mean AUC,from,to,range shown
+ds004504,"Amplitude itself, AD ranked against controls",0.4943,0.3553,0.6399,95% CI over people
+ds004504,"Classifier on noise, 50 sets",0.4232,0.3352,0.7126,lowest and highest set
+ds004504,"Amplitude itself, diagnoses shuffled",0.496,0.3752,0.6341,middle 95%
+ds004504,"Classifier on noise, diagnoses shuffled",0.4811,0.3083,0.6304,middle 95%
+BrainLat,"Amplitude itself, AD ranked against controls",1.0,1.0,1.0,95% CI over people
+BrainLat,"Classifier on noise, 50 sets",0.9982,0.9982,0.9982,lowest and highest set
+BrainLat,"Amplitude itself, diagnoses shuffled",0.493,0.3596,0.6477,middle 95%
+BrainLat,"Classifier on noise, diagnoses shuffled",0.5018,0.3577,0.6672,middle 95%

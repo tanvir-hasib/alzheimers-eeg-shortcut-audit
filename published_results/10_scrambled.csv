@@ -1,0 +1,4 @@
+network trained on,AUC,low,high,difference,d low,d high
+Recordings as they are,0.906,0.8315,0.964,0.0,0.0,0.0
+"Timing scrambled, relations kept",0.8952,0.817,0.958,-0.0107,-0.0265,0.0015
+"Timing scrambled, relations lost",0.9429,0.8905,0.9842,0.0369,-0.0107,0.0958

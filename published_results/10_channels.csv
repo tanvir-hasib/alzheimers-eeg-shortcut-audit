@@ -1,0 +1,37 @@
+channels,dataset,pair,model,AUC,low,high
+All 19 channels,ds004504,AD vs controls,Band power,0.5805,0.4467,0.7028
+All 19 channels,ds004504,FTD vs controls,Band power,0.7076,0.5622,0.8411
+All 19 channels,ds004504,AD vs FTD,Band power,0.5588,0.4271,0.6925
+All 19 channels,BrainLat,AD vs controls,Band power,0.7997,0.6917,0.8938
+All 19 channels,BrainLat,FTD vs controls,Band power,0.5376,0.3721,0.6974
+All 19 channels,BrainLat,AD vs FTD,Band power,0.4831,0.328,0.6408
+Without temporal channels,ds004504,AD vs controls,Band power,0.6076,0.4748,0.7299
+Without temporal channels,ds004504,FTD vs controls,Band power,0.7436,0.6132,0.8631
+Without temporal channels,ds004504,AD vs FTD,Band power,0.5829,0.4461,0.7191
+Without temporal channels,BrainLat,AD vs controls,Band power,0.7521,0.6372,0.856
+Without temporal channels,BrainLat,FTD vs controls,Band power,0.6412,0.4826,0.7842
+Without temporal channels,BrainLat,AD vs FTD,Band power,0.5365,0.3788,0.6995
+Only temporal channels,ds004504,AD vs controls,Band power,0.5326,0.4007,0.6545
+Only temporal channels,ds004504,FTD vs controls,Band power,0.5452,0.4038,0.6932
+Only temporal channels,ds004504,AD vs FTD,Band power,0.5515,0.4022,0.7017
+Only temporal channels,BrainLat,AD vs controls,Band power,0.9092,0.8318,0.9697
+Only temporal channels,BrainLat,FTD vs controls,Band power,0.8154,0.6939,0.9173
+Only temporal channels,BrainLat,AD vs FTD,Band power,0.5466,0.401,0.6995
+Without frontopolar channels,ds004504,AD vs controls,Band power,0.5936,0.4636,0.7181
+Without frontopolar channels,ds004504,FTD vs controls,Band power,0.7446,0.6102,0.8646
+Without frontopolar channels,ds004504,AD vs FTD,Band power,0.6502,0.5113,0.7766
+Without frontopolar channels,BrainLat,AD vs controls,Band power,0.7899,0.6872,0.8827
+Without frontopolar channels,BrainLat,FTD vs controls,Band power,0.5064,0.3576,0.6574
+Without frontopolar channels,BrainLat,AD vs FTD,Band power,0.5106,0.346,0.6677
+"Only central, parietal and occipital",ds004504,AD vs controls,Band power,0.613,0.4862,0.7356
+"Only central, parietal and occipital",ds004504,FTD vs controls,Band power,0.7971,0.6646,0.9025
+"Only central, parietal and occipital",ds004504,AD vs FTD,Band power,0.5193,0.3836,0.6546
+"Only central, parietal and occipital",BrainLat,AD vs controls,Band power,0.7696,0.6717,0.8572
+"Only central, parietal and occipital",BrainLat,FTD vs controls,Band power,0.6672,0.5341,0.7859
+"Only central, parietal and occipital",BrainLat,AD vs FTD,Band power,0.6021,0.4449,0.7534
+All 19 channels,BrainLat,AD vs controls,Shallow network,0.906,0.8315,0.964
+Without temporal channels,BrainLat,AD vs controls,Shallow network,0.9119,0.841,0.9685
+Only temporal channels,BrainLat,AD vs controls,Shallow network,0.9991,0.9964,1.0
+All 19 channels,BrainLat,FTD vs controls,Shallow network,0.6591,0.5191,0.7859
+All 19 channels,BrainLat,AD vs FTD,Shallow network,0.3656,0.2317,0.5037
+"All 19 channels, recording filtered before cutting",BrainLat,AD vs controls,Shallow network,0.9054,0.8312,0.964

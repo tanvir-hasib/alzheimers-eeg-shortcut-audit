@@ -1,0 +1,20 @@
+model,people,value
+Shallow network,everyone,0.906
+Shallow network,"leave one out, lowest",0.9029
+Shallow network,"leave one out, highest",0.9223
+Shallow network,without the 5 best of each group,0.8708
+Shallow network,share of AD patients above the median control,1.0
+Shallow network,share of AD patients above 90% of controls,0.6571
+Shallow network,"only AR (16 AD, 19 controls)",0.9583
+Shallow network,"only CL (19 AD, 13 controls)",0.8421
+Band power,everyone,0.7997
+Band power,"leave one out, lowest",0.7932
+Band power,"leave one out, highest",0.8203
+Band power,without the 5 best of each group,0.7329
+Band power,share of AD patients above the median control,0.9143
+Band power,share of AD patients above 90% of controls,0.6
+Band power,"only AR (16 AD, 19 controls)",0.864
+Band power,"only CL (19 AD, 13 controls)",0.7314
+Band power,trained again without the tenth with most temporal power (61 people left),0.7177
+Relations between channels,everyone,0.6012
+Relations between channels,trained again without the tenth with most temporal power,0.5891
